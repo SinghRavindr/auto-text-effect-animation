@@ -1,21 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Auto Text Effect Animation - README</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 40px;
-            line-height: 1.6;
-        }
-        code {
-            background: #eee;
-            padding: 3px 6px;
-        }
-    </style>
-</head>
-<body>
 
 <h1>Auto Text Effect Animation</h1>
 
